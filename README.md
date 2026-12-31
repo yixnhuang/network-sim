@@ -5,7 +5,7 @@ layer-3 core switch, an EtherChannel-trunked access layer, RIPv2 between two
 routers, NAT to an outside network, a wireless VLAN, and an ACL. The `.pkt`
 topology and the exported device configurations are both here.
 
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-AGPL--3.0--or--later-blue.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Complete-success.svg)](#project-status)
 [![Platform](https://img.shields.io/badge/Platform-Packet%20Tracer-informational.svg)](#requirements)
 
@@ -73,11 +73,15 @@ Complete. A finished networking study, kept as a record.
 
 Copyright 2025 Yixuan Huang
 
-Distributed under the [MIT License](LICENSE). Cisco Packet Tracer, Cisco IOS
-syntax and Cisco trademarks belong to Cisco Systems and are not covered by this
-license.
+This project is open source under the [GNU Affero General Public License,
+version 3 or any later version](LICENSE). You may use, change, and share it.
+Whoever passes on a changed version, or lets others use one over a network, has
+to offer its source under the same license.
+
+Cisco Packet Tracer, Cisco IOS syntax and Cisco trademarks belong to Cisco
+Systems and are not covered by this license.
 
 ## Contact
 
 - Website: [yixuanhuang.com](https://yixuanhuang.com)
-- Email: [yixnhuang@gmail.com](mailto:yixnhuang@gmail.com)
+- Email: [yixuan@yixuanhuang.com](mailto:yixuan@yixuanhuang.com)
